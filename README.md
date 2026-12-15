@@ -1,133 +1,124 @@
 # 🚀 HERO Data Communication Simulator
 
-<p align="center">
-  **An Interactive Data Communication Learning & Simulation Tool**
-  <br>
-  Built with Python and Tkinter
-</p>
+A modern, interactive desktop application built with Python to demonstrate and simulate fundamental Data Communication concepts through a user-friendly graphical interface.
+
+**Version:** 1.0.0  
+**Platform:** Windows  
+**Developer:** Hero Halder
 
 ---
 
-## 📌 Overview
+## 📥 Download
 
-**HERO Data Communication Simulator** is a Python-based desktop application designed to demonstrate and simulate fundamental concepts of Data Communication and Networking.
+Get the latest Windows release:
 
-It provides an interactive environment for understanding line encoding, signal transmission, noise effects, error detection and correction, and IPv4 subnet calculations.
+- **[⬇️ Download Portable Version](https://github.com/HeroHalder/HERO-Data-Communication-Simulator/releases/latest/download/HERO_Data_Communication_Simulator.exe)** — Run directly without installation.
+- **[⬇️ Download Windows Installer](https://github.com/HeroHalder/HERO-Data-Communication-Simulator/releases/latest/download/HERO_Data_Communication_Simulator_Setup.exe)** — Install the application on your computer.
 
-The project combines theoretical networking concepts with practical simulations through a graphical user interface (GUI).
+[View All Releases](https://github.com/HeroHalder/HERO-Data-Communication-Simulator/releases)
 
-## ✨ Core Modules
+---
 
-### 1. Line Encoding & Decoding
-- Digital data representation.
-- Line encoding techniques.
-- Encoding and decoding visualization.
+## ✨ Features
 
-### 2. Transmission & Noise
-- Signal transmission simulation.
-- Noise effect demonstration.
-- Signal behavior analysis.
+- **Data Encoding:** Explore and visualize different data encoding techniques.
+- **Data Transmission:** Simulate data transmission concepts.
+- **Error Detection & Correction:** Work with Parity Check, Checksum, CRC, and Hamming Code.
+- **IPv4:** Explore IPv4 addressing concepts.
+- **Interactive Interface:** Learn through an easy-to-use graphical interface.
+- **Modern Dark Theme:** Enjoy a clean and comfortable user experience.
 
-### 3. Error Detection & Correction
-- Parity Check.
-- Checksum.
-- Cyclic Redundancy Check (CRC).
-- Hamming Code.
-- Error detection and correction concepts.
-
-### 4. IPv4 & Subnet Calculator
-- IPv4 address analysis.
-- Decimal to Binary conversion.
-- Binary to Decimal conversion.
-- CIDR notation analysis.
-- Subnet mask calculation.
-- Wildcard mask calculation.
-- Network and broadcast address.
-- First and last usable host.
-- Total and usable host calculation.
+---
 
 ## 🛠️ Technologies Used
 
-- **Language:** Python
-- **GUI Framework:** Tkinter
-- **Networking:** Python `ipaddress` module
-- **Interface:** Custom Tkinter-based UI
-
-## 💻 Installation & Usage
-
-### Requirements
-- Python 3.10 or later
+- Python
 - Tkinter
+- Matplotlib
+- PyInstaller
+- Inno Setup
 
-### Clone the Repository
+---
+
+## 💻 Installation
+
+### Option 1: Portable Version
+
+1. Download `HERO_Data_Communication_Simulator.exe`.
+2. Double-click the downloaded file.
+3. Start using the application.
+
+No separate Python installation is required.
+
+### Option 2: Windows Installer
+
+1. Download `HERO_Data_Communication_Simulator_Setup.exe`.
+2. Run the installer.
+3. Follow the installation wizard.
+4. Launch HERO Data Communication Simulator from the Start Menu or Desktop shortcut.
+
+---
+
+## 🧑‍💻 Run from Source
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/HeroHalder/HERO-Data-Communication-Simulator.git
 ```
 
-### Navigate to the Project Directory
+Navigate to the project directory:
 
 ```bash
-cd YOUR_REPOSITORY
+cd HERO-Data-Communication-Simulator
 ```
 
-### Run the Application
+Install Matplotlib:
+
+```bash
+pip install matplotlib
+```
+
+Run the application:
 
 ```bash
 python main.py
 ```
 
-## 📂 Project Structure
+---
 
-```text
-HERO_DATA_COMMUNICATION_SIMULATOR/
-│
-├── main.py
-│
-├── core/
-│   └── config.py
-│
-├── modules/
-│   ├── encoding/
-│   └── ipv4/
-│
-├── ui/
-│   ├── app.py
-│   ├── theme.py
-│   └── pages/
-│
-├── tests/
-│
-├── README.md
-└── LICENSE
-```
+## 📂 Project Repository
 
-## 🎯 Project Objectives
+Explore the source code, follow development updates, and contribute:
 
-- Understand fundamental Data Communication concepts.
-- Visualize digital signal encoding and transmission.
-- Explore noise and error control mechanisms.
-- Practice IPv4 addressing and subnet calculations.
-- Make networking concepts easier to learn through interactive simulations.
-
-## 👨‍💻 Author
-
-**Hero Halder**
-
-Creator and Developer of HERO Data Communication Simulator.
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
-You are free to use, modify, and distribute this project, provided that the original copyright notice and license are included.
-
-**Copyright (c) 2026 Hero Halder**
+[GitHub Repository — HERO Data Communication Simulator](https://github.com/HeroHalder/HERO-Data-Communication-Simulator)
 
 ---
 
-<p align="center">
-  Made with ❤️ by <a href="https://www.youtube.com/@Hero_Halder"><b>Hero Halder</b></a>
-  <br>
-  <i>Learn • Simulate • Understand</i>
-</p>
+## 📌 Release History
+
+### v1.0.0 — Initial Release
+
+- Initial public release.
+- Interactive Data Communication learning modules.
+- Windows Portable executable.
+- Windows Installer with Start Menu and Desktop shortcuts.
+- Application icon integration.
+
+[View v1.0.0 Release](https://github.com/HeroHalder/HERO-Data-Communication-Simulator/releases/tag/v1.0.0)
+
+---
+
+## 📺 YouTube Channel
+
+Follow my journey, projects, and development updates:
+
+**[▶ Hero Halder — YouTube Channel](https://www.youtube.com/@Hero_Halder)**
+
+---
+
+## 👨‍💻 Created and Developed by
+
+**Hero Halder**
+
+*Building ideas into software.*
