@@ -57,6 +57,8 @@ def configure_theme(root):
         foreground=COLORS["muted"]
     )
 
+    # BUTTON
+
     style.configure(
         "TButton",
         background=COLORS["surface_light"],
@@ -77,6 +79,8 @@ def configure_theme(root):
         ]
     )
 
+    # PRIMARY BUTTON
+
     style.configure(
         "Primary.TButton",
         background=COLORS["primary"],
@@ -92,6 +96,8 @@ def configure_theme(root):
             ("pressed", COLORS["primary"])
         ]
     )
+
+    # NOTEBOOK
 
     style.configure(
         "TNotebook",
@@ -118,6 +124,8 @@ def configure_theme(root):
         ]
     )
 
+    # ENTRY
+
     style.configure(
         "TEntry",
         fieldbackground=COLORS["surface_light"],
@@ -126,13 +134,73 @@ def configure_theme(root):
         padding=9
     )
 
+    # COMBOBOX - DARK THEME FIX
+
     style.configure(
         "TCombobox",
-        fieldbackground=COLORS["surface_light"],
-        background=COLORS["surface_light"],
+        fieldbackground=COLORS["surface"],
+        background=COLORS["surface"],
         foreground=COLORS["text"],
+        arrowcolor=COLORS["text"],
+        bordercolor=COLORS["border"],
+        lightcolor=COLORS["border"],
+        darkcolor=COLORS["border"],
         padding=8
     )
+
+    style.map(
+        "TCombobox",
+        fieldbackground=[
+            ("readonly", COLORS["surface"]),
+            ("focus", COLORS["surface"])
+        ],
+        background=[
+            ("readonly", COLORS["surface"]),
+            ("active", COLORS["surface_light"])
+        ],
+        foreground=[
+            ("readonly", COLORS["text"])
+        ],
+        selectbackground=[
+            ("readonly", COLORS["surface"])
+        ],
+        selectforeground=[
+            ("readonly", COLORS["text"])
+        ],
+        arrowcolor=[
+            ("active", COLORS["accent"]),
+            ("readonly", COLORS["text"])
+        ]
+    )
+
+    # COMBOBOX DROPDOWN LIST
+
+    root.option_add(
+        "*TCombobox*Listbox.background",
+        COLORS["surface"]
+    )
+
+    root.option_add(
+        "*TCombobox*Listbox.foreground",
+        COLORS["text"]
+    )
+
+    root.option_add(
+        "*TCombobox*Listbox.selectBackground",
+        COLORS["secondary"]
+    )
+
+    root.option_add(
+        "*TCombobox*Listbox.selectForeground",
+        "#FFFFFF"
+    )
+
+    root.option_add(
+        "*TCombobox*Listbox.font",
+        ("Segoe UI", 10)
+    )
+
+    # SCROLLBAR
 
     style.configure(
         "Vertical.TScrollbar",
@@ -143,5 +211,7 @@ def configure_theme(root):
     )
 
     return style
+
+
 def setup_theme(root):
     return configure_theme(root)
